@@ -1,0 +1,42 @@
+ZIBALDONE - CONDIZIONI D'USO E LICENZA
+Versione 0.4.0 - 2026
+
+Copyright (c) 2026 Giuseppe Innamorato. Tutti i diritti riservati.
+
+1. USO GRATUITO A SCOPO DIDATTICO
+Scuole, docenti, studenti, enti di formazione, musei e associazioni possono
+usare, installare e distribuire copie NON MODIFICATE di Zibaldone per attività
+didattiche non commerciali, senza chiedere permesso all'autore.
+
+2. ALTRI USI
+Ogni altro uso, la vendita, la modifica, la decompilazione o la
+ridistribuzione del codice sorgente richiedono il permesso scritto
+dell'autore.
+
+3. ESCLUSIONE DI GARANZIA
+Il software è fornito «così com'è», senza garanzie di alcun tipo, esplicite o
+implicite, comprese quelle di commerciabilità e di idoneità a uno scopo
+particolare. In nessun caso l'autore sarà responsabile di danni, perdite di
+dati o altri problemi derivanti dall'uso del software.
+
+4. DATI PERSONALI
+Zibaldone salva le note solo sul computer dell'utilizzatore e non invia dati
+all'autore né a terzi. Il rispetto del Regolamento (UE) 2016/679 (GDPR) nel
+trattamento dei dati inseriti nelle note è a carico dell'utilizzatore.
+
+5. COMPONENTI DI TERZE PARTI
+Zibaldone usa componenti open source (tra cui Tauri, Tiptap, SQLite,
+Fontsource) distribuiti con le rispettive licenze, che restano valide per
+quei componenti.
+
+Per richieste di permesso: Giuseppe Innamorato, ginnamorato1961@gmail.com
+
+-------------------------------------------------------------------------------
+ZIBALDONE - TERMS OF USE AND LICENCE (English summary)
+Copyright (c) 2026 Giuseppe Innamorato. All rights reserved.
+Free for educational use: schools, teachers, students, training bodies,
+museums and associations may use, install and distribute unmodified copies
+for non-commercial teaching without asking permission. Any other use, sale,
+modification or redistribution of the code requires the author's written
+permission. Provided "as is", without warranty of any kind.
+Permission requests: Giuseppe Innamorato, ginnamorato1961@gmail.com
