@@ -22,12 +22,12 @@ I file sono nella pagina [Releases](https://github.com/giuseppeinnamorato/zibald
 | Windows 10/11 (64 bit) | `Zibaldone_0.38.0_x64-setup.exe` | Doppio clic; non servono diritti di amministratore |
 | Windows, senza installare | `Zibaldone-0.38.0-windows-portatile.zip` | Scompatta tutto e avvia `Zibaldone.exe` |
 | Mac con Apple Silicon (M1 o successivo) | `Zibaldone_0.38.0_aarch64.dmg` | Trascina l'icona in Applicazioni |
-| Mac con processore Intel, macOS Tahoe (26) | `Zibaldone_0.38.0_x64.dmg` | Trascina l'icona in Applicazioni |
+| Mac con processore Intel, da macOS Tahoe (26) in poi | `Zibaldone_0.38.0_x64.dmg` | Trascina l'icona in Applicazioni |
 | Ubuntu 24.04+ e derivate | `Zibaldone_0.38.0_amd64.deb` | `sudo apt install ./Zibaldone_0.38.0_amd64.deb` |
 | Fedora | `Zibaldone-0.38.0-1.x86_64.rpm` | `sudo dnf install ./Zibaldone-0.38.0-1.x86_64.rpm` |
 | Altre distribuzioni Linux recenti | `Zibaldone_0.38.0_amd64.AppImage` | `chmod +x` sul file, poi doppio clic |
 
-I pacchetti Linux richiedono glibc 2.39 o successiva. Per sapere quale Mac hai: menu Apple › *Informazioni su questo Mac*. Sui Mac Intel l'app è stata provata con macOS Tahoe; con macOS Sequoia (15) al momento non funziona.
+I pacchetti Linux richiedono glibc 2.39 o successiva. Per sapere quale Mac hai: menu Apple › *Informazioni su questo Mac*. I Mac Intel sono supportati da macOS Tahoe (26) in poi: con Sequoia (15) e versioni precedenti l'app non è supportata.
 
 **Avvisi al primo avvio.** L'app non ha una firma riconosciuta da Microsoft o da Apple, quindi il sistema mostra un avviso.
 
@@ -71,12 +71,12 @@ The files are on the [Releases](https://github.com/giuseppeinnamorato/zibaldone/
 | Windows 10/11 (64-bit) | `Zibaldone_0.38.0_x64-setup.exe` | Double-click; no administrator rights needed |
 | Windows, no installation | `Zibaldone-0.38.0-windows-portatile.zip` | Unzip everything and run `Zibaldone.exe` |
 | Mac with Apple Silicon (M1 or later) | `Zibaldone_0.38.0_aarch64.dmg` | Drag the icon into Applications |
-| Mac with an Intel processor, macOS Tahoe (26) | `Zibaldone_0.38.0_x64.dmg` | Drag the icon into Applications |
+| Mac with an Intel processor, macOS Tahoe (26) or later | `Zibaldone_0.38.0_x64.dmg` | Drag the icon into Applications |
 | Ubuntu 24.04+ and derivatives | `Zibaldone_0.38.0_amd64.deb` | `sudo apt install ./Zibaldone_0.38.0_amd64.deb` |
 | Fedora | `Zibaldone-0.38.0-1.x86_64.rpm` | `sudo dnf install ./Zibaldone-0.38.0-1.x86_64.rpm` |
 | Other recent Linux distributions | `Zibaldone_0.38.0_amd64.AppImage` | `chmod +x` the file, then double-click |
 
-The Linux packages need glibc 2.39 or later. To find out which Mac you have: Apple menu › *About This Mac*. On Intel Macs the app has been tested with macOS Tahoe; with macOS Sequoia (15) it does not currently work.
+The Linux packages need glibc 2.39 or later. To find out which Mac you have: Apple menu › *About This Mac*. Intel Macs are supported from macOS Tahoe (26) onwards: Sequoia (15) and earlier versions are not supported.
 
 **First-launch warnings.** The app has no signature recognised by Microsoft or Apple, so the system shows a warning.
 
