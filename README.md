@@ -19,13 +19,13 @@ I file sono nella pagina [Releases](https://github.com/giuseppeinnamorato/zibald
 
 | Sistema | File | Come si installa |
 |---|---|---|
-| Windows 10/11 (64 bit) | `Zibaldone_0.38.0_x64-setup.exe` | Doppio clic; non servono diritti di amministratore |
-| Windows, senza installare | `Zibaldone-0.38.0-windows-portatile.zip` | Scompatta tutto e avvia `Zibaldone.exe` |
-| Mac con Apple Silicon (M1 o successivo) | `Zibaldone_0.38.0_aarch64.dmg` | Trascina l'icona in Applicazioni |
-| Mac con processore Intel, da macOS Tahoe (26) in poi | `Zibaldone_0.38.0_x64.dmg` | Trascina l'icona in Applicazioni |
-| Ubuntu 24.04+ e derivate | `Zibaldone_0.38.0_amd64.deb` | `sudo apt install ./Zibaldone_0.38.0_amd64.deb` |
-| Fedora | `Zibaldone-0.38.0-1.x86_64.rpm` | `sudo dnf install ./Zibaldone-0.38.0-1.x86_64.rpm` |
-| Altre distribuzioni Linux recenti | `Zibaldone_0.38.0_amd64.AppImage` | `chmod +x` sul file, poi doppio clic |
+| Windows 10/11 (64 bit) | `Zibaldone_0.40.0_x64-setup.exe` | Doppio clic; non servono diritti di amministratore |
+| Windows, senza installare | `Zibaldone-0.40.0-windows-portatile.zip` | Scompatta tutto e avvia `Zibaldone.exe` |
+| Mac con Apple Silicon (M1 o successivo) | `Zibaldone_0.40.0_aarch64.dmg` | Trascina l'icona in Applicazioni |
+| Mac con processore Intel, da macOS Tahoe (26) in poi | `Zibaldone_0.40.0_x64.dmg` | Trascina l'icona in Applicazioni |
+| Ubuntu 24.04+ e derivate | `Zibaldone_0.40.0_amd64.deb` | `sudo apt install ./Zibaldone_0.40.0_amd64.deb` |
+| Fedora | `Zibaldone-0.40.0-1.x86_64.rpm` | `sudo dnf install ./Zibaldone-0.40.0-1.x86_64.rpm` |
+| Altre distribuzioni Linux recenti | `Zibaldone_0.40.0_amd64.AppImage` | `chmod +x` sul file, poi doppio clic |
 
 I pacchetti Linux richiedono glibc 2.39 o successiva. Per sapere quale Mac hai: menu Apple › *Informazioni su questo Mac*. I Mac Intel sono supportati da macOS Tahoe (26) in poi: con Sequoia (15) e versioni precedenti l'app non è supportata.
 
@@ -40,8 +40,8 @@ Per controllare che un file sia quello originale, confronta la sua impronta SHA-
 
 ### Documentazione
 
-- [Manuale d'uso in italiano (PDF)](manuali/Zibaldone-manuale-0.38.0.pdf)
-- [Manuale d'uso in inglese (PDF)](manuali/Zibaldone-user-manual-0.38.0-EN.pdf)
+- [Manuale d'uso in italiano (PDF)](manuali/Zibaldone-manuale-0.40.0.pdf)
+- [Manuale d'uso in inglese (PDF)](manuali/Zibaldone-user-manual-0.40.0-EN.pdf)
 
 ### Licenza
 
@@ -68,13 +68,13 @@ The files are on the [Releases](https://github.com/giuseppeinnamorato/zibaldone/
 
 | System | File | How to install |
 |---|---|---|
-| Windows 10/11 (64-bit) | `Zibaldone_0.38.0_x64-setup.exe` | Double-click; no administrator rights needed |
-| Windows, no installation | `Zibaldone-0.38.0-windows-portatile.zip` | Unzip everything and run `Zibaldone.exe` |
-| Mac with Apple Silicon (M1 or later) | `Zibaldone_0.38.0_aarch64.dmg` | Drag the icon into Applications |
-| Mac with an Intel processor, macOS Tahoe (26) or later | `Zibaldone_0.38.0_x64.dmg` | Drag the icon into Applications |
-| Ubuntu 24.04+ and derivatives | `Zibaldone_0.38.0_amd64.deb` | `sudo apt install ./Zibaldone_0.38.0_amd64.deb` |
-| Fedora | `Zibaldone-0.38.0-1.x86_64.rpm` | `sudo dnf install ./Zibaldone-0.38.0-1.x86_64.rpm` |
-| Other recent Linux distributions | `Zibaldone_0.38.0_amd64.AppImage` | `chmod +x` the file, then double-click |
+| Windows 10/11 (64-bit) | `Zibaldone_0.40.0_x64-setup.exe` | Double-click; no administrator rights needed |
+| Windows, no installation | `Zibaldone-0.40.0-windows-portatile.zip` | Unzip everything and run `Zibaldone.exe` |
+| Mac with Apple Silicon (M1 or later) | `Zibaldone_0.40.0_aarch64.dmg` | Drag the icon into Applications |
+| Mac with an Intel processor, macOS Tahoe (26) or later | `Zibaldone_0.40.0_x64.dmg` | Drag the icon into Applications |
+| Ubuntu 24.04+ and derivatives | `Zibaldone_0.40.0_amd64.deb` | `sudo apt install ./Zibaldone_0.40.0_amd64.deb` |
+| Fedora | `Zibaldone-0.40.0-1.x86_64.rpm` | `sudo dnf install ./Zibaldone-0.40.0-1.x86_64.rpm` |
+| Other recent Linux distributions | `Zibaldone_0.40.0_amd64.AppImage` | `chmod +x` the file, then double-click |
 
 The Linux packages need glibc 2.39 or later. To find out which Mac you have: Apple menu › *About This Mac*. Intel Macs are supported from macOS Tahoe (26) onwards: Sequoia (15) and earlier versions are not supported.
 
@@ -89,8 +89,8 @@ To check that a file is the original one, compare its SHA-256 checksum with the 
 
 ### Documentation
 
-- [User manual in English (PDF)](manuali/Zibaldone-user-manual-0.38.0-EN.pdf)
-- [User manual in Italian (PDF)](manuali/Zibaldone-manuale-0.38.0.pdf)
+- [User manual in English (PDF)](manuali/Zibaldone-user-manual-0.40.0-EN.pdf)
+- [User manual in Italian (PDF)](manuali/Zibaldone-manuale-0.40.0.pdf)
 
 ### Licence
 
