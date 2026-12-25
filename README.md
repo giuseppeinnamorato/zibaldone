@@ -11,7 +11,7 @@ Il tuo quaderno di pensieri collegati: un'app di *second brain* che gira sul tuo
 - **Le note sono tue.** Ogni nota è un file Markdown in una cartella scelta da te, compatibile con Obsidian.
 - **Funziona senza Internet.** Nessun account, nessuna pubblicità, nessuna telemetria. Si collega alla rete solo quando lo chiedi tu, per esempio per archiviare una pagina web o usare un'AI nel cloud.
 - **Cresce con te.** Tre livelli di interfaccia: Base, Intermedio e Avanzato.
-- **Pensato per la scuola.** Guida interattiva, percorsi guidati, flashcard e ripasso, lavagne, pacchetti lezione.
+- **Pensato per l'uso personale e per la didattica.** Guida interattiva, percorsi guidati, flashcard e ripasso, lavagne, pacchetti lezione.
 
 ### Scaricare e installare
 
@@ -58,7 +58,7 @@ Your notebook of connected thoughts: a *second brain* app that runs on your own 
 - **Your notes belong to you.** Every note is a Markdown file in a folder you choose, compatible with Obsidian.
 - **It works offline.** No account, no ads, no telemetry. It only goes online when you ask it to, for example to save a web page or use a cloud AI.
 - **It grows with you.** Three interface levels: Basic, Intermediate and Advanced.
-- **Designed for school.** Interactive guide, guided paths, flashcards and review, canvases, lesson packages.
+- **Designed for personal use and for teaching.** Interactive guide, guided paths, flashcards and review, canvases, lesson packages.
 
 The interface is available in Italian and English.
 
