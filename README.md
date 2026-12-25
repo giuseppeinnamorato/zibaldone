@@ -45,7 +45,7 @@ Per controllare che un file sia quello originale, confronta la sua impronta SHA-
 
 ### Licenza
 
-© 2026 Giuseppe Innamorato. Software proprietario, gratuito per uso didattico non commerciale. Gli altri usi richiedono il permesso scritto dell'autore: vedi [LICENZA.txt](LICENZA.txt). Questo repository contiene la documentazione e gli installer, non il codice sorgente.
+© 2026 Giuseppe Innamorato. Software proprietario, gratuito per uso personale e didattico non commerciale. Gli altri usi richiedono il permesso scritto dell'autore: vedi [LICENZA.txt](LICENZA.txt). Questo repository contiene la documentazione e gli installer, non il codice sorgente.
 
 **Contatti:** Giuseppe Innamorato, [ginnamorato1961@gmail.com](mailto:ginnamorato1961@gmail.com)
 
@@ -94,6 +94,6 @@ To check that a file is the original one, compare its SHA-256 checksum with the 
 
 ### Licence
 
-© 2026 Giuseppe Innamorato. Proprietary software, free for non-commercial educational use. Any other use requires the author's written permission: see [LICENZA.txt](LICENZA.txt), which includes an English summary. This repository contains the documentation and the installers, not the source code.
+© 2026 Giuseppe Innamorato. Proprietary software, free for non-commercial personal and educational use. Any other use requires the author's written permission: see [LICENZA.txt](LICENZA.txt), which includes an English summary. This repository contains the documentation and the installers, not the source code.
 
 **Contact:** Giuseppe Innamorato, [ginnamorato1961@gmail.com](mailto:ginnamorato1961@gmail.com)

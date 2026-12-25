@@ -3,7 +3,9 @@ Versione 0.4.0 - 2026
 
 Copyright (c) 2026 Giuseppe Innamorato. Tutti i diritti riservati.
 
-1. USO GRATUITO A SCOPO DIDATTICO
+1. USO GRATUITO PERSONALE E DIDATTICO
+Chiunque può installare e usare gratuitamente Zibaldone per uso personale non
+commerciale, senza chiedere permesso all'autore.
 Scuole, docenti, studenti, enti di formazione, musei e associazioni possono
 usare, installare e distribuire copie NON MODIFICATE di Zibaldone per attività
 didattiche non commerciali, senza chiedere permesso all'autore.
@@ -34,6 +36,8 @@ Per richieste di permesso: Giuseppe Innamorato, ginnamorato1961@gmail.com
 -------------------------------------------------------------------------------
 ZIBALDONE - TERMS OF USE AND LICENCE (English summary)
 Copyright (c) 2026 Giuseppe Innamorato. All rights reserved.
+Free for personal use: anyone may install and use Zibaldone for personal,
+non-commercial purposes without asking permission.
 Free for educational use: schools, teachers, students, training bodies,
 museums and associations may use, install and distribute unmodified copies
 for non-commercial teaching without asking permission. Any other use, sale,
